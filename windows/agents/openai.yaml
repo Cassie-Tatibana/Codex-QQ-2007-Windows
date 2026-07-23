@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex QQ 2007 for Windows"
+  short_description: "Apply, personalize, verify, or restore the QQ2007-style Codex skin"
+  default_prompt: "Use $codex-qq-2007-windows to install, personalize, verify, update, or safely restore the QQ2007-style Codex skin on Windows."

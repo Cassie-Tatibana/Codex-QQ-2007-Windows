@@ -1,0 +1,25 @@
+name: Windows engine checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  windows-tests:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run Windows regressions
+        shell: powershell
+        run: .\windows\tests\run-tests.ps1
+      - name: Validate QQ2007 payload
+        shell: powershell
+        run: node .\windows\scripts\injector.mjs --check-payload --theme-dir .\windows\presets\preset-codex-1907-deep
