@@ -1043,7 +1043,7 @@
     setTextContent(chromeParts.subtitle, THEME.brandSubtitle || "CODEX DREAM SKIN");
     setTextContent(chromeParts.status, THEME.statusText || "DREAM SKIN ONLINE");
     setTextContent(chromeParts.quote, THEME.quote || "MAKE SOMETHING WONDERFUL");
-    setTextContent(chromeParts.statusbarName, `${PROFILE.nickname || "张奈斯"} ${PROFILE.level || "LV07"}`);
+    setTextContent(chromeParts.statusbarName, `${PROFILE.nickname || "Codex小蓝"} ${PROFILE.level || "LV07"}`);
     setTextContent(chromeParts.profileSignature, PROFILE.signature || "别迷恋姐，姐只是个传说。");
     const statusLabel = PROFILE.status === "busy" ? "忙碌" : PROFILE.status === "offline" ? "离线" : "在线";
     setTextContent(chromeParts.statusCurrent, `● ${statusLabel}`);

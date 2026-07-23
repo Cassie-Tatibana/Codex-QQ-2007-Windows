@@ -6,6 +6,8 @@
 
 ## 主要效果
 
+![Codex QQ 2007 for Windows 界面预览](./docs/preview-qq2007.png)
+
 - XP Luna 蓝色标题栏和 Office 2003 风格工具栏
 - 左侧原生项目与任务、中间 Codex 会话、右侧静态好友与 QQ 秀面板
 - QQ2007 深度界面与原版 Codex 一键切换
